@@ -157,7 +157,7 @@ Fetched with Playwright (Chromium, headless) or `curl`. Each row has a gated `.m
 | Bosch | `BMI423_DS000.pdf` | BMI423 | bosch-sensortec.com |
 | Bosch | `BMM350_DS001-27.pdf` | BMM350 compass | mouser.com (mirror) |
 | ST | `LSM6DSO_DS12140.pdf`, `LSM6DSV16X_DS13510.pdf`, `LSM6DSV32X.pdf`, `LSM6DSK320X.pdf`, `L3GD20.pdf`, `LIS3MDL.pdf`, `LIS2MDL.pdf` | ST IMUs and compasses | st.com |
-| QST | `QMC5883P_Datasheet_RevE.pdf` | QMC5883P rev E | saved by hand (qstcorp.com is unreachable from the host) |
+| QST | `QMC5883P_Datasheet_RevE.pdf` | QMC5883P rev E | saved by hand (qstcorp.com is unreachable from the author's network) |
 | Honeywell | `HMC5883L.pdf` | HMC5883L | media.digikey.com (mirror) |
 | Isentek | `IST8310_V1.8.pdf` | IST8310 | assets.isentek.com |
 | Memsic | `MMC5603NJ_RevB.pdf` | MMC5603NJ | memsic.com |
@@ -230,7 +230,7 @@ Fetched with Playwright (Chromium) or `curl`. Mirror hosts are marked; the vendo
 | Maxim | `MAX7456_Datasheet.pdf` | MAX7456 | analog.com |
 | u-blox | `NEO-M8_DataSheet_UBX-13003366.pdf`, `MAX-M10S_DataSheet_UBX-20035208.pdf` | NEO-M8N, MAX-M10S | u-blox.com |
 
-Not retrieved: MX66UW1G45G (no public datasheet; the sibling MX66U1G45G is public), TOFSense (ftp.nooploop.com unreachable from the host), QMP6988 (m5stack host unreachable), CC2500 (aggregator mirrors only), PB04, UPT1, Lidar MT, SmartAudio and Tramp (protocol documents), IR transponders (ARCITimer, ERLT, iLap), SD card specification, current-sensor parts, camera control.
+Not retrieved: MX66UW1G45G (no public datasheet; the sibling MX66U1G45G is public), TOFSense (ftp.nooploop.com unreachable from the author's network), QMP6988 (m5stack host unreachable), CC2500 (aggregator mirrors only), PB04, UPT1, Lidar MT, SmartAudio and Tramp (protocol documents), IR transponders (ARCITimer, ERLT, iLap), SD card specification, current-sensor parts, camera control.
 
 ## Also in BF but not searched yet
 

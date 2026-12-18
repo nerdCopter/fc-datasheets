@@ -7,3 +7,6 @@
 .playwright-mcp/
 __pycache__/
 *.log
+
+# Keep the procedure file; a personal global ignore may list AGENTS.md.
+!AGENTS.md

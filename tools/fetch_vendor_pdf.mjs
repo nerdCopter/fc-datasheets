@@ -9,7 +9,7 @@
 //
 // Why a headed browser: curl and headless Chrome get HTTP/2 INTERNAL_ERROR from st.com. Default: a Chrome window
 // opens on the current DISPLAY (visible). `--hidden` (before the command) runs it on a private virtual display
-// instead; use it only when the user allowed a hidden browser, and say so in the reply (the script also prints a notice).
+// instead; use it only when a hidden browser is acceptable (the script prints a notice).
 // The "get" origin page must be on the same site as the PDFs (the fetch runs inside that page, with its cookies).
 // Environment: CHROME (default google-chrome), XVFB_DISPLAY (with --hidden: display to use, default the first free from :97), TMPDIR (browser profiles are created there; /tmp when that path is too long).
 import { spawn } from 'node:child_process';
@@ -30,7 +30,7 @@ const HIDDEN = process.argv.includes('--hidden');
 const argv = process.argv.slice(2).filter(a => a !== '--hidden');
 
 async function launch() {
-  const display = HIDDEN ? freeDisplay() : (process.env.DISPLAY || (() => { throw new Error('no DISPLAY for a visible browser; use --hidden only if the user allowed it'); })());
+  const display = HIDDEN ? freeDisplay() : (process.env.DISPLAY || (() => { throw new Error('no DISPLAY for a visible browser; use --hidden for a browser on a virtual display'); })());
   console.error(HIDDEN ? `NOTICE: HIDDEN browser on private virtual display ${display} (no window is shown)` : `NOTICE: visible browser window on display ${display}`);
   let base = process.env.TMPDIR || tmpdir();
   if (join(base, 'vendor-pdf-chrome-XXXXXX').length > 80) base = '/tmp';   // Chrome's profile socket path must stay under about 100 characters

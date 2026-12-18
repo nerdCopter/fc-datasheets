@@ -16,9 +16,9 @@ for i,p in enumerate(rd.pages,1):
     if len(T(t))<15 and len(ocr)<20 and len(p.images)>0:
         img=pdfium.PdfDocument(pdf)[i-1].render(scale=2).to_pil()
         import io;b=io.BytesIO();img.save(b,"PNG")
-        body=json.dumps({"model":"glm-ocr:latest","prompt":"Text Recognition:","images":[base64.b64encode(b.getvalue()).decode()],"stream":False,"options":{"temperature":0}}).encode()
+        body=json.dumps({"model":os.environ.get("OCR_MODEL","glm-ocr:latest"),"prompt":"Text Recognition:","images":[base64.b64encode(b.getvalue()).decode()],"stream":False,"options":{"temperature":0}}).encode()
         try:
-            r=json.load(urllib.request.urlopen(urllib.request.Request("http://127.0.0.1:11434/api/generate",body,{"Content-Type":"application/json"}),timeout=600))["response"].strip()
+            r=json.load(urllib.request.urlopen(urllib.request.Request(os.environ.get("OCR_URL","http://127.0.0.1:11434/api/generate"),body,{"Content-Type":"application/json"}),timeout=600))["response"].strip()
             if r: ocr.append((i,r))
         except Exception as e: ocr.append((i,"OCR failed: "+str(e)[:60]))
         continue
