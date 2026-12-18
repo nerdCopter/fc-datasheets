@@ -1,0 +1,9 @@
+# Source PDFs and figure images are not published (size, vendor copyright).
+*.pdf
+*.PDF
+*_artifacts/
+# Download and run leftovers.
+*.b64
+.playwright-mcp/
+__pycache__/
+*.log

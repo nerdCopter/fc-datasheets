@@ -1,0 +1,3 @@
+# Converted vendor text is kept as produced: trailing spaces are Markdown line breaks and tabs come from the source.
+*.md -whitespace
+*.txt -whitespace
