@@ -17,7 +17,7 @@ Treat a converted file as a fast index into the PDF, not as the final authority.
 
 The documents are the property of their vendors. This repository is an unofficial conversion for technical reference. No vendor reviewed, endorsed or is affiliated with it. The source PDFs are not included; [`DATASHEET-LIST.md`](DATASHEET-LIST.md) links to the vendor download pages.
 
-A rights holder who wants a file removed can open an issue in this repository, or file a notice through GitHub. The file will be removed promptly. See [`NOTICE.md`](NOTICE.md). The scripts and the hand-written documentation are under the MIT license ([`LICENSE`](LICENSE)); the converted text is not.
+A rights holder who wants a file removed can open an issue in this repository, or file a notice through GitHub. The file will be removed promptly. See [`NOTICE.md`](NOTICE.md). The scripts and the hand-written documentation are dedicated to the public domain under the Unlicense ([`LICENSE`](LICENSE)); the converted text is not.
 
 ## Layout
 
